@@ -4,7 +4,7 @@
 
 I build tools that help people decide what to do next, whether that means interpreting a model’s results or figuring out which records need a closer look.
 
-[Selected work](#selected-work) · [About](#about) · [Experience](#experience) · [Research](#research) · [Awards](#awards) · [LinkedIn](https://www.linkedin.com/in/saifur-rahman-3734saif/)
+[Selected work](#selected-work) · [About](#about) · [Experience](#experience) · [Research](#research) · [Awards](#awards) · [LinkedIn](https://www.linkedin.com/in/saifurrahman019/)
 
 ## Selected work
 
